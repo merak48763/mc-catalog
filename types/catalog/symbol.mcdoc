@@ -3,18 +3,17 @@
 // dot (d) - "◆ "
 dispatch catalog:keys/prefix[
   "empty",
+  "a",
   "c",
   "d",
   "c+a",
   "c+c",
-  "c+e",
   "d+d",
   "ca+d",
   "cc+a",
   "cc+d",
   "cca+d",
   "ccd+d",
-  "dcc+a",
 ] to ()
 
 dispatch catalog:keys/page[

@@ -20,10 +20,6 @@ data modify storage catalog:registry prefixes.c+c set value { \
   with: [{text: "\ue001▋ \ue001", font: "catalog:space"}], \
   extra: [{text: "▋ ", color: "#ffdd99"}] \
 }
-data modify storage catalog:registry prefixes.c+e set value { \
-  translate: "catalog.fmt.wrap", fallback: "  ", \
-  with: [{text: "\ue001▋ ", font: "catalog:space"}] \
-}
 data modify storage catalog:registry prefixes.d+d set value { \
   translate: "catalog.fmt.wrap", fallback: "  ", \
   with: [{text: "◆ ", font: "catalog:space"}], \
@@ -57,9 +53,4 @@ data modify storage catalog:registry prefixes.ccd+d set value { \
   translate: "catalog.fmt.wrap", fallback: "      ", \
   with: [{text: "\ue001▋ \ue001▋ ◆ ", font: "catalog:space"}], \
   extra: [{text: "◆ ", color: "#ffdd99"}] \
-}
-data modify storage catalog:registry prefixes.dcc+a set value { \
-  translate: "catalog.fmt.wrap", fallback: "      ", \
-  with: [{text: "◆ \ue001▋ \ue001▋ ", font: "catalog:space"}], \
-  extra: [{text: "▶ ", color: "#ffdd99"}] \
 }
