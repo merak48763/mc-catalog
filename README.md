@@ -247,7 +247,7 @@ When both `context` and `linked` are not present, the **Index** can be reduced t
 
 \[Since 26.3\]
 
-This predicate can check if this pack is installed.
+The predicate can check if this pack is installed.
 
 ```json
 {
@@ -255,6 +255,8 @@ This predicate can check if this pack is installed.
   "terms": "#catalog:installed"
 }
 ```
+
+To suppress loading error when this pack is not installed, create an empty `#catalog:installed` predicate tag in your own pack.
 
 # Palette
 
