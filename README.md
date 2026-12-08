@@ -5,7 +5,7 @@
 ![The Universe Cat](doc_images/murcat.png)
 
 Adapted from the Lexica module of [pearuhdox/Cartographer-2.0](https://github.com/pearuhdox/Cartographer-2.0).  
-Target Minecraft version: 1.21.11 ~ 26.3  
+Target Minecraft version: 1.21.11 ~ 26.4  
 Check `v1.4.4` tag for legacy version.
 
 # Showcase
