@@ -3,6 +3,7 @@
 // dot (d) - "◆ "
 dispatch catalog:keys/prefix[
   "empty",
+  "a",
   "c",
   "d",
   "c+a",
@@ -111,6 +112,7 @@ dispatch catalog:keys/page[
   "keyword/curse",
   "keyword/piercing_level",
   "keyword/ignited_arrow",
+  "keyword/freezing_timer",
   "keyword/lingering_potion",
   "keyword/spectral_arrow",
   "keyword/tipped_arrow",
@@ -139,3 +141,6 @@ dispatch catalog:keys/page[
   "keyword/enchantable/vanishing",
   "keyword/enchantable/weapon",
 ] to ()
+
+#[since="26.4"]
+dispatch catalog:keys/page["effect/freezing"] to ()
