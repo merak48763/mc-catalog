@@ -154,7 +154,7 @@ data modify storage catalog:registry pages."enchantment/smite" set value { \
       ] \
     } \
   ], \
-  context_type: "enchantment", button_color: 11141375 \
+  context_type: "enchantment" \
 }
 ```
 
