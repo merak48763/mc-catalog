@@ -172,7 +172,7 @@ dispatch catalog:keys/page["enchantment/binding_curse"] to ()
 
 Descriptions are defined under the `prefixes` tag in command storage `catalog:registry`.
 
-Data register should happen in `#catalog:register_data` function tag.
+Data registering should happen in `#catalog:register_data` function tag.
 
 ### Data Structure
 
@@ -278,6 +278,7 @@ There are the colors used by the builtin descriptions.
   - Positive effect: `#8888ff`
   - Negative effect: `#ff8888`
   - Neutral attribute: `#cccccc`
+- Prefix: `#ffdd99`
 - Dynamic values:
   - Positive:
     - Number: `#8888ff`
