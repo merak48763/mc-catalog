@@ -35,7 +35,7 @@ data modify storage catalog:zzz book.item.components."minecraft:lore" \
     color: "white", italic: false, \
     with: [{ \
       translate: "catalog.fmt.keybind", fallback: "[%s]", \
-      with: [{keybind: "key.use", color: "yellow"}] \
+      with: [{translate: "key.mouse.right", color: "yellow"}] \
     }] \
   }
 data modify storage catalog:zzz book.item.components."minecraft:lore" \
@@ -44,7 +44,7 @@ data modify storage catalog:zzz book.item.components."minecraft:lore" \
     color: "white", italic: false, \
     with: [{ \
       translate: "catalog.fmt.keybind", fallback: "[%s]", \
-      with: [{keybind: "key.use", color: "yellow"}] \
+      with: [{translate: "key.mouse.right", color: "yellow"}] \
     }] \
   }
 
